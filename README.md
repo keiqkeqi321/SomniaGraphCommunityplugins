@@ -1,6 +1,6 @@
 # SomniaGraphCommunityplugins
 
-存放 SomniaGraph 官方维护的社区插件。主工程 [somniagraph-ts](https://github.com/keiqkeqi321/somniagraph-ts) 只保留随安装包分发的内置插件和格式示例，不保留这些插件的源码，只在文档里记录它们的去处。
+存放 SomniaGraph 官方维护的社区插件。主工程 [somniagraph-ts](https://github.com/keiqkeqi321/somniagraph-ts) 只保留随安装包分发的内置插件和格式示例，不保留这些插件的源码。
 
 ## 目录约定
 
