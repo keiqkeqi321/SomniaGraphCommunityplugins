@@ -40,7 +40,7 @@ SomniaGraph 官方社区插件，带鉴权的多 Skill 组合。四个 Skill 同
 
 ```powershell
 npm run build:packages
-node scripts/package-plugin.mjs <本仓库路径>/plugins/zcode-generation
+node scripts/plugin.mjs package <本仓库路径>/plugins/zcode-generation
 ```
 
 产物在主工程的 `var/plugin-builds/zcode-generation-<版本>.zip`。在 Cloud Console「插件包」上传，App「应用插件」安装。同名同版本发布后不可替换，改动前先升 `plugin.json` 的版本号。安装后 Skill 名带 `p_zcode-generation_` 前缀，`${PLUGIN_DIR}` 被替换为该版本的插件内容目录。

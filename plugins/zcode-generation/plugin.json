@@ -1,13 +1,6 @@
 {
-  "schema_version": 1,
   "name": "zcode-generation",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "通过 ZCode 登录使用 Seedream 生图、Seedance 生视频和 Hyper3D 生成 3D 模型（目前只支持个人版套餐）。使用前请了解：① 生成任务会消耗你自己的 ZCode Coding Plan 额度。② 本插件是非官方实现，SomniaGraph 也不在智谱 Coding Plan 的指定工具清单内；按智谱的使用须知，用于非支持工具会被限制套餐权益。③ 本机 ZCode 已登录时，只读使用它的登录凭据；没有时引导你在浏览器里登录 Z.ai 账号，登录信息加密保存在 ~/.somnia/zcode-auth。④ 依赖 ZCode 的内部接口，对方调整后可能失效。",
-  "icon": "icon.png",
-  "components": [
-    { "id": "zcode-auth", "type": "skill", "path": "zcode-auth" },
-    { "id": "seedream", "type": "skill", "path": "seedream" },
-    { "id": "seedance", "type": "skill", "path": "seedance" },
-    { "id": "hyper3d", "type": "skill", "path": "hyper3d" }
-  ]
+  "skills": "./skills"
 }
