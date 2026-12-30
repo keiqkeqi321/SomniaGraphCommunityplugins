@@ -1,0 +1,22 @@
+{
+  "name": "blender",
+  "version": "0.4.1",
+  "description": "引导安装和使用官方 Blender CLI，逐轮打开界面建模，实际看图后调整同一项目。",
+  "license": "GPL-3.0-or-later",
+  "author": {
+    "name": "Z.ai",
+    "url": "https://z.ai"
+  },
+  "homepage": "https://www.blender.org",
+  "keywords": [
+    "blender",
+    "blender-cli",
+    "3d",
+    "render",
+    "bpy",
+    "gltf",
+    "batch",
+    "automation"
+  ],
+  "skills": "skills"
+}

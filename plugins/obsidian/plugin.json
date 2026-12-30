@@ -1,0 +1,10 @@
+{
+  "name": "obsidian",
+  "version": "0.1.2",
+  "description": "Obsidian 写作技能：Obsidian 笔记格式、Bases、JSON Canvas、Excalidraw 与 Mermaid 图表，以及 Obsidian CLI 的使用与准备。",
+  "license": "MIT",
+  "author": {
+    "name": "Z.ai"
+  },
+  "skills": "skills"
+}
