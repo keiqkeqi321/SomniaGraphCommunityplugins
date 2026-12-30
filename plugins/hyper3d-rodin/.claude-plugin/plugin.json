@@ -1,0 +1,13 @@
+{
+  "name": "hyper3d-rodin",
+  "version": "0.1.1",
+  "description": "用 Hyper3D Rodin 把文字或参考图片生成 3D 模型，把模型拆分为独立部件并下载到项目。",
+  "license": "MIT",
+  "author": {
+    "name": "Deemos",
+    "url": "https://hyper3d.ai"
+  },
+  "homepage": "https://hyper3d.ai",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}

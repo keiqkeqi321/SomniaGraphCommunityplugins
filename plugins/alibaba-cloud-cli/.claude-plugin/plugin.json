@@ -1,0 +1,21 @@
+{
+  "name": "alibaba-cloud-cli",
+  "version": "0.1.2",
+  "description": "阿里云 CLI 工作流：配置凭证与 profile，并安全执行云资源查询和操作。",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Z.ai",
+    "url": "https://z.ai"
+  },
+  "homepage": "https://www.alibabacloud.com/help/en/cli/",
+  "keywords": [
+    "alibaba-cloud",
+    "aliyun",
+    "aliyun-cli",
+    "cloud",
+    "ecs",
+    "oss",
+    "ram"
+  ],
+  "skills": "skills"
+}

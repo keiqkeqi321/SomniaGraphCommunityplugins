@@ -1,0 +1,22 @@
+{
+  "name": "lark-cli",
+  "version": "0.1.2",
+  "description": "Lark CLI 工作流：覆盖文档、表格、多维表格、日历、消息等 SaaS 资源，并引导应用配置与 OAuth 登录。",
+  "license": "MIT",
+  "author": {
+    "name": "Z.ai",
+    "url": "https://z.ai"
+  },
+  "homepage": "https://github.com/larksuite/cli",
+  "keywords": [
+    "feishu",
+    "lark",
+    "lark-cli",
+    "docs",
+    "sheets",
+    "base",
+    "calendar",
+    "messaging"
+  ],
+  "skills": "skills"
+}

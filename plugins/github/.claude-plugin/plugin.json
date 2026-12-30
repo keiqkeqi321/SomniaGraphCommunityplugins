@@ -1,0 +1,10 @@
+{
+  "name": "github",
+  "version": "0.1.4",
+  "description": "基于 GitHub CLI 的 GitHub 工作流，覆盖提交、Pull Request、Issue、Release、Actions、仓库、Codespaces 等资源。",
+  "author": {
+    "name": "Z.ai",
+    "url": "https://z.ai"
+  },
+  "skills": "skills"
+}

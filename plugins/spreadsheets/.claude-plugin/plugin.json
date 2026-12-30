@@ -1,0 +1,10 @@
+{
+  "name": "spreadsheets",
+  "version": "0.2.10",
+  "description": "面向 XLSX 的电子表格技能：创建、编辑、分析、图表与格式转换。",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Z.ai"
+  },
+  "skills": "skills"
+}

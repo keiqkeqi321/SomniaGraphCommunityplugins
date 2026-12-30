@@ -1,0 +1,10 @@
+{
+  "name": "pdf",
+  "version": "0.2.11",
+  "description": "PDF 制作技能：报告、简历、海报、封面的排版与渲染输出，以及既有 PDF 的提取、合并、拆分与表单填写。",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Z.ai"
+  },
+  "skills": "skills"
+}

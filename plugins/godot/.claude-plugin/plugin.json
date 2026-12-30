@@ -1,0 +1,12 @@
+{
+  "name": "godot",
+  "version": "0.4.0",
+  "description": "使用官方 Godot CLI 开发游戏，在原版桌面编辑器中查看每轮场景与运行效果。",
+  "license": "MIT",
+  "author": {
+    "name": "ZCode"
+  },
+  "homepage": "https://godotengine.org",
+  "skills": "skills",
+  "commands": "commands"
+}

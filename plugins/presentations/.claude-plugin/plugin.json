@@ -1,0 +1,10 @@
+{
+  "name": "presentations",
+  "version": "0.2.10",
+  "description": "面向 PPTX 的演示文稿制作技能：创建、编辑与排版。",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Z.ai"
+  },
+  "skills": "skills"
+}

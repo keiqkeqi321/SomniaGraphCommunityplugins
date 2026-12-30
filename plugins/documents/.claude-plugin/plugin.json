@@ -1,0 +1,10 @@
+{
+  "name": "documents",
+  "version": "0.2.10",
+  "description": "面向 DOCX 的 Word 文档制作技能：创建、编辑、排版、审阅与批注。",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Z.ai"
+  },
+  "skills": "skills"
+}
